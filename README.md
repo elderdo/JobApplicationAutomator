@@ -40,6 +40,20 @@ The generator replaces these exact markers in the template's body paragraphs:
 
 Older templates using `[specific COBOL support, maintenance, or modernization requirement from the posting]` remain supported. For non-technical jobs, `job.application_or_platform` can describe a program or area of work.
 
+### Example: Python developer
+For a Python developer role, replace the `job` object in your configuration with details from the posting, for example:
+
+```json
+"job": {
+  "exact_title": "Python Developer",
+  "key_requirement": "developing and testing Python applications",
+  "application_or_platform": "data processing platform",
+  "business_priority": "reliable and timely data delivery"
+}
+```
+
+Keep the other configuration sections and review the template wording before generating the letter.
+
 ## Running tests
 1. In VS Code, select the `.venv` interpreter.
 2. Run **Terminal > Run Task > Install test dependencies** once.
