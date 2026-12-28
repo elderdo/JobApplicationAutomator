@@ -1,0 +1,17 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "python.analysis.typeCheckingMode": "basic",
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "job_config.json": "json"
+  },
+  "json.validate.enable": true,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true
+  },
+  "cSpell.enabledLanguageIds": [
+    "COBOL",
+    "ACUCOBOL"
+  ]
+}

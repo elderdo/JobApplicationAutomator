@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Generate cover letter (job_config.json)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/tailor_cover_letter.py",
+      "args": [
+        "--config",
+        "${workspaceFolder}/job_config.json"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    }
+  ]
+}
