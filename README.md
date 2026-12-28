@@ -1,4 +1,6 @@
-# COBOL Cover Letter Generator (VS Code)
+# Job Application Automator
+
+Currently includes a COBOL cover-letter generator for VS Code.
 
 ## First-time setup (Windows 11)
 1. Extract this ZIP to a folder and open that **folder** in VS Code.
