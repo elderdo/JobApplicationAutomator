@@ -1,0 +1,31 @@
+{
+  "application": {
+    "date": "today"
+  },
+  "organization": {
+    "name": "Acme Inc.",
+    "location": "Remote, United States"
+  },
+  "job": {
+    "exact_title": "COBOL Application Support Developer",
+    "key_requirement": "maintaining and troubleshooting COBOL applications",
+    "application_or_platform": "business applications",
+    "business_priority": "reliable production support"
+  },
+  "hiring": {
+    "recipient": "Hiring Team"
+  },
+  "work_arrangement": {
+    "mode": "remote",
+    "within_accepted_counties": false,
+    "mention_remote_readiness": true,
+    "accepted_on_site_counties": [
+      "Metropolis County, SomeState, USA",
+      "Smallville County, SomeState, USA"
+    ]
+  },
+  "files": {
+    "template": "cover_letter_template.docx",
+    "output": "Acme_Cover_Letter.docx"
+  }
+}

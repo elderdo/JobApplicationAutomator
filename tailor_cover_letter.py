@@ -8,8 +8,16 @@ import argparse
 import json
 import re
 from datetime import date, datetime
+from importlib import import_module
 from pathlib import Path
-from docx import Document
+
+try:
+    Document = import_module('docx').Document
+except ImportError as exc:
+    raise SystemExit(
+        'Missing dependency: install python-docx with '
+        '`python -m pip install python-docx`.'
+    ) from exc
 
 
 def required(obj, key, context):

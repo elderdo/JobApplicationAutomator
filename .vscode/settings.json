@@ -10,8 +10,9 @@
     "**/__pycache__": true,
     "**/.pytest_cache": true
   },
-  "cSpell.enabledLanguageIds": [
-    "COBOL",
-    "ACUCOBOL"
-  ]
+  "cSpell.enabledFileTypes": {
+    "COBOL": true,
+    "ACUCOBOL": true
+  },
+  "cSpell.words": ["pycache", "venv"]
 }

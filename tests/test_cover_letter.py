@@ -4,8 +4,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-import pytest
-from docx import Document
+import pytest  # pyright: ignore[reportMissingImports]
+
+Document = pytest.importorskip("docx").Document
 
 SCRIPT = Path(__file__).resolve().parents[1] / "tailor_cover_letter.py"
 
@@ -128,9 +129,33 @@ def test_refuses_to_overwrite_template(tmp_path):
 
 
 def test_missing_template_reports_error(tmp_path):
-    config, config_file, template, output = make_project(tmp_path)
+    _, config_file, template, output = make_project(tmp_path)
     template.unlink()
     result = run_app(config_file)
     assert result.returncode != 0
     assert "template not found" in result.stderr.lower()
     assert not output.exists()
+
+
+def test_included_acme_example_and_template(tmp_path):
+    root = SCRIPT.parent
+    config = json.loads((root / "job_config.example.json").read_text(encoding="utf-8"))
+    template = root / config["files"]["template"]
+    (tmp_path / template.name).write_bytes(template.read_bytes())
+    config_file = tmp_path / "job_config.example.json"
+    config_file.write_text(json.dumps(config), encoding="utf-8")
+
+    result = run_app(config_file)
+
+    assert result.returncode == 0, result.stderr
+    text = letter_text(tmp_path / config["files"]["output"])
+    for expected in (
+        "Acme Inc.",
+        "COBOL Application Support Developer",
+        "maintaining and troubleshooting COBOL applications",
+        "business applications",
+        "reliable production support",
+        "collaborate remotely",
+    ):
+        assert expected in text
+    assert "[" not in text
