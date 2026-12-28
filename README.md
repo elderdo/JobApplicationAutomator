@@ -2,6 +2,13 @@
 
 Currently includes a cover-letter generator for VS Code that can be customized for different jobs.
 
+## Prerequisites
+- Install Python 3 for your platform from [python.org/downloads](https://www.python.org/downloads/). On Linux, Python may already be installed or available through your distribution's package manager; see [Python's Unix installation guide](https://docs.python.org/3/using/unix.html).
+- Check the installation with `py --version` on Windows or `python3 --version` on macOS and Linux.
+- The project also needs `python-docx`, which the **Install dependencies** task installs. Test dependencies are covered below.
+
+The setup and command examples below are for Windows.
+
 ## First-time setup (Windows 11)
 1. Extract this ZIP to a folder and open that **folder** in VS Code.
 2. Make a copy of the included generic `cover_letter_template.docx`, for example `my_cover_letter.docx`. In your copy, replace the fictional name `John Doe` with your name and customize the wording to accurately reflect your experience.
