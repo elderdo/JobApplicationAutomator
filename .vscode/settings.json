@@ -14,5 +14,12 @@
     "COBOL": true,
     "ACUCOBOL": true
   },
-  "cSpell.words": ["pycache", "venv"]
+  "cSpell.words": [
+    "pycache",
+    "venv"
+  ],
+  "cSpell.enabledLanguageIds": [
+    "COBOL",
+    "ACUCOBOL"
+  ]
 }
