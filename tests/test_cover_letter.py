@@ -151,11 +151,12 @@ def test_included_acme_example_and_template(tmp_path):
     text = letter_text(tmp_path / config["files"]["output"])
     for expected in (
         "Acme Inc.",
-        "COBOL Application Support Developer",
-        "maintaining and troubleshooting COBOL applications",
-        "business applications",
-        "reliable production support",
+        "Customer Support Specialist",
+        "responding to customer inquiries and resolving issues",
+        "customer support program",
+        "timely and helpful customer service",
         "collaborate remotely",
     ):
         assert expected in text
     assert "[" not in text
+    assert "COBOL" not in text

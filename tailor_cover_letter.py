@@ -85,6 +85,7 @@ def main():
         '[Location or Remote]': f'{location} ({mode})',
         '[Exact Job Title]': title,
         '[Hiring Manager Name or Hiring Team]': manager,
+        '[specific job requirement from the posting]': requirement,
         '[specific COBOL support, maintenance, or modernization requirement from the posting]': requirement,
         '[specific application or platform]': platform,
         '[specific business or technical priority]': priority,

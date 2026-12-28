@@ -1,6 +1,6 @@
 # Job Application Automator
 
-Currently includes a COBOL cover-letter generator for VS Code.
+Currently includes a cover-letter generator for VS Code that can be customized for different jobs.
 
 ## First-time setup (Windows 11)
 1. Extract this ZIP to a folder and open that **folder** in VS Code.
@@ -32,11 +32,13 @@ The generator replaces these exact markers in the template's body paragraphs:
 | `[Location or Remote]` | `organization.location` and `work_arrangement.mode` |
 | `[Exact Job Title]` | `job.exact_title` |
 | `[Hiring Manager Name or Hiring Team]` | `hiring.recipient` |
-| `[specific COBOL support, maintenance, or modernization requirement from the posting]` | `job.key_requirement` |
+| `[specific job requirement from the posting]` | `job.key_requirement` |
 | `[specific application or platform]` | `job.application_or_platform` |
 | `[specific business or technical priority]` | `job.business_priority` |
 
 `John Doe` is ordinary template text, not an automatically replaced marker; edit it in your copy of the Word template. The optional remote-readiness sentence is added to the paragraph beginning `I would welcome the opportunity` when enabled for a remote job.
+
+Older templates using `[specific COBOL support, maintenance, or modernization requirement from the posting]` remain supported. For non-technical jobs, `job.application_or_platform` can describe a program or area of work.
 
 ## Running tests
 1. In VS Code, select the `.venv` interpreter.
